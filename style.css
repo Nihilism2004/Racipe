@@ -1,0 +1,128 @@
+@font-face {
+    font-family: text1;
+    src: url(media/fonts/outfit/static/Outfit-Black.ttf);
+}
+@font-face {
+    font-family: text2;
+    src: url(media/fonts/outfit/static/Outfit-Bold.ttf);
+}
+@font-face {
+    font-family: text3;
+    src: url(media/fonts/outfit/static/Outfit-ExtraBold.ttf);
+}
+@font-face {
+    font-family: text4;
+    src: url(media/fonts/outfit/static/Outfit-ExtraLight.ttf);
+}
+@font-face {
+    font-family: text5;
+    src: url(media/fonts/outfit/static/Outfit-Light.ttf);
+}
+@font-face {
+    font-family: text6;
+    src: url(media/fonts/outfit/static/Outfit-Medium.ttf);
+}
+@font-face {
+    font-family: text7;
+    src: url(media/fonts/outfit/static/Outfit-Regular.ttf);
+}
+@font-face {
+    font-family: text8;
+    src: url(media/fonts/outfit/static/Outfit-SemiBold.ttf);
+}
+@font-face {
+    font-family: text9;
+    src: url(media/fonts/outfit/static/Outfit-Thin.ttf);
+}
+body{
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    height: 70%;
+    flex-direction: column;
+    background-color:rgba(235, 193, 127, 0.584);
+}
+#div1{
+    background-color: white;
+    display:flex;
+    justify-content: center;
+    align-items: left;
+    margin: 0;
+    height: 100%;
+    width: 1000px;;
+    flex-direction: column;
+    padding: 30px;
+    border-radius: 30px;
+    margin: 30px;
+
+}
+img{
+    width: 750px;
+}
+h1{
+ font-size: xxx-large;  
+ 
+}
+p{
+    font-family: text4;
+    font-size: x-large;
+    font-weight: 500;
+}
+#div2{
+        background-color: #fc9dd920;
+          font-family: text4;
+    font-size: x-large;
+    font-weight: 500;
+    border-radius: 10px;
+    padding: 20px;
+    width: 900px;
+} 
+h3{
+    color: rgb(100, 2, 90);
+    
+}   
+h2{
+    color: rgb(143, 34, 34);
+    font-size: xx-large;
+}
+.div3{
+       font-family: text4;
+    font-size: x-large;
+    font-weight: 500;
+    border-radius: 10px;
+    padding: 20px;
+    width: 900px;
+
+}
+hr{
+    width: 950px;
+}
+table{
+      font-family: text4;
+    font-size: x-large;
+    font-weight: 500;
+    border-radius: 10px;
+    padding: 20px;
+    width: 950px;
+    padding: 10px;
+    margin: auto;
+    border-collapse: collapse;
+}
+tr{
+    border-bottom: 1px solid gray;
+
+}
+.td{
+    font-family: text4;
+    color: rgb(143, 34, 34);
+}
+ol li::marker{
+      font-family: text4;
+    color: rgb(143, 34, 34);
+    font-weight: bolder;
+}
+ul li::marker{
+      font-family: text4;
+    color: rgb(143, 34, 34);
+}
